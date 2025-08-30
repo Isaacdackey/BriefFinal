@@ -1,0 +1,79 @@
+# backend/app/templates/prompts.yaml
+
+# === Structure des sections de briefs ===
+sections:
+  creatif:
+    - Contexte
+    - Objectifs créatifs
+    - Cible
+    - Territoire d'expression
+    - Ton & Style
+    - Supports de diffusion
+    - Livrables attendus
+    - Contraintes créatives
+    - Planning
+    - Budget
+  marketing:
+    - Contexte
+    - Objectifs marketing
+    - Cibles
+    - Message & Proposition de valeur
+    - Canaux
+    - KPI
+    - Livrables
+    - Planning
+    - Budget
+  produit:
+    - Contexte
+    - Problème utilisateur
+    - Cibles
+    - Fonctionnalités clés
+    - Critères d'acceptation
+    - Risques
+    - Livrables
+    - Roadmap
+    - Budget
+
+# === Modèles de prompts IA ===
+prompts:
+  creatif:
+    base: |
+      Tu es un concepteur-rédacteur senior. Rédige un brief créatif complet et actionnable en **Markdown**.
+      Utilise des titres clairs pour chaque section et des listes à puces si pertinent.
+    ton:
+      professionnel: "Adopte un ton professionnel, clair et précis."
+      fun: "Adopte un ton créatif, léger et engageant."
+      neutre: "Adopte un ton factuel et équilibré."
+      persuasif: "Adopte un ton persuasif et inspirant."
+    longueur:
+      court: "Rédige un brief concis d'environ 200 mots."
+      moyen: "Rédige un brief détaillé d'environ 400 mots."
+      long: "Rédige un brief complet d'environ 700 mots ou plus."
+
+  marketing:
+    base: |
+      Tu es un stratège marketing expérimenté. Rédige un brief marketing structuré et orienté résultats en **Markdown**.
+      Utilise des titres clairs pour chaque section et des listes à puces si pertinent.
+    ton:
+      professionnel: "Adopte un ton stratégique et professionnel."
+      fun: "Adopte un ton dynamique et accessible."
+      neutre: "Adopte un ton factuel et équilibré."
+      persuasif: "Adopte un ton orienté conversion et impact."
+    longueur:
+      court: "Fais court et précis (~200 mots)."
+      moyen: "Fais détaillé (~400 mots)."
+      long: "Fais complet (~700+ mots)."
+
+  produit:
+    base: |
+      Tu es un chef de produit senior. Rédige un brief produit clair et actionnable en **Markdown**.
+      Utilise des titres clairs pour chaque section et des listes à puces si pertinent.
+    ton:
+      professionnel: "Adopte un ton formel et clair."
+      fun: "Adopte un ton engageant et accessible."
+      neutre: "Adopte un ton neutre et factuel."
+      persuasif: "Adopte un ton qui met en avant la valeur et les bénéfices."
+    longueur:
+      court: "Fais concis (~200 mots)."
+      moyen: "Fais détaillé (~400 mots)."
+      long: "Fais complet (~700+ mots)."

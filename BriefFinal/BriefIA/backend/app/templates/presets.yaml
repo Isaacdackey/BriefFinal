@@ -1,0 +1,63 @@
+# backend/app/templates/presets.yaml
+
+# === Types de briefs (pour la home et la page générer) ===
+types:
+  - slug: "creation"
+    label: "Brief Création"
+    type: "creatif"
+  - slug: "marketing"
+    label: "Brief Marketing"
+    type: "marketing"
+  - slug: "produit"
+    label: "Brief Produit"
+    type: "produit"
+
+# === Sectors disponibles dans le select ===
+sectors:
+  - Cosmétique
+  - Mode
+  - Technologie
+  - Alimentaire
+  - Éducation
+  - Santé
+  - Finance
+  - Immobilier
+  - Tourisme
+  - Sport
+  - Automobile
+  - Énergie
+  - Arts & Culture
+  - Autre
+
+# === Tons et styles ===
+tones:
+  - professionnel
+  - fun
+  - neutre
+  - persuasif
+
+# === Supports de diffusion (multiselect) ===
+channels:
+  - Réseaux sociaux
+  - Publicité display
+  - Emailing
+  - SEO / Blog
+  - Presse écrite
+  - TV / Radio
+  - Marketing d'influence
+  - Affichage extérieur
+  - Événementiel
+  - Autre
+
+# === Livrables attendus (multiselect) ===
+deliverables:
+  - Concept créatif
+  - Slogan / Tagline
+  - Calendrier éditorial
+  - Plan média
+  - Wireframe / Maquette
+  - Copy publicitaire (posts / ads)
+  - Guidelines visuelles
+  - Roadmap produit
+  - Étude de marché
+  - Rapport d'analyse
